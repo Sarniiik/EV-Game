@@ -1,0 +1,4 @@
+run,seed,first_best_fitness,final_best_fitness,final_average_fitness,improvement
+1,42,0.9,1.0,0.9412499999999999,0.09999999999999998
+2,123,1.0,1.0,0.97625,0.0
+3,2026,0.95,1.0,0.96125,0.050000000000000044
